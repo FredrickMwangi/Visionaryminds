@@ -1491,9 +1491,9 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 :is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label*="Facebook"],
 :is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label*="Facebook"]:hover {
   background: #1877F2; color: #fff; border-color: #1877F2;
-}
-:is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label$="X"],
-:is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label$="X"]:hover {
+}   
+:is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label*="TikTok"],
+:is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label*="TikTok"]:hover {
   background: #000; color: #fff; border-color: rgba(255,255,255,0.25);
 }
 :is(.footer-social-a, .leader-social-btn, .contact-social-link)[aria-label*="Instagram"],
